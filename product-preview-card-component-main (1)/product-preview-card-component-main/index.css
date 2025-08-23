@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:  hsl(30, 38%, 92%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+
+}
+
+.card-image{
+    max-width: 300px;
+}
+.card{
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 600px;
+    background: hsl(0, 0%, 100%) ;
+}
+
+.texts{
+    margin: 0 20px;
+}
+
+h4{
+    padding-top: 20px;
+    color: hsl(228, 12%, 48%);
+    font-weight: 400;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+
+p{
+    color: hsl(228, 12%, 48%);
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.price{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.confirmed-price{
+    color:  hsl(158, 36%, 37%);
+}
+
+.deleted-price{
+    font-size: 15px;
+   font-weight: 400;
+   text-decoration: line-through;
+}
+
+button{
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    background:hsl(158, 36%, 37%);
+    margin-bottom: 20px;
+    width: 250px;
+    color:hsl(0, 0%, 100%) ;
+}
